@@ -1,27 +1,124 @@
-# 💫 About Me:
-B.TECH in Computer Science & Data Science
+<div align="center">
+  <img src="banner.svg" alt="Sumanth Gajjela - Data Science Undergraduate" width="100%">
+</div>
 
-Developing skills in programming, data analysis, and ML basics
+<p align="center">
+  <a href="#about">About</a> &nbsp;·&nbsp;
+  <a href="#technical-skills">Skills</a> &nbsp;·&nbsp;
+  <a href="#featured-projects">Projects</a> &nbsp;·&nbsp;
+  <a href="#contact">Contact</a>
+</p>
 
-Applying knowledge through hands-on projects
+<p align="center">
+  <a href="https://www.linkedin.com/in/YOUR-LINKEDIN-ID"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="mailto:YOUR-EMAIL@example.com"><img src="https://img.shields.io/badge/Email-24292F?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+  <a href="https://github.com/SumanthG-1312?tab=repositories"><img src="https://img.shields.io/badge/Repositories-24292F?style=for-the-badge&logo=github&logoColor=white" alt="Repositories"></a>
+</p>
 
-Focused on continuous learning and improvement<br>
+<br>
 
+<table>
+<tr>
+<td width="55%" valign="top">
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/sumanthgajjela_13) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/Sumanth Gajjela) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/@SumanthGajjela) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:sumanthgajjela13@gmail.com) 
+### About
 
-# 💻 Tech Stack:
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=SumanthG-1312&theme=transparent&hide_border=true&include_all_commits=false&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=SumanthG-1312&theme=transparent&hide_border=true)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=SumanthG-1312&theme=transparent&hide_border=true&include_all_commits=false&count_private=false&layout=compact)
+B.Tech student in Computer Science & Data Science, focused on building practical, well-structured solutions with data and code. I enjoy turning problems into clean algorithms and applying machine learning fundamentals through hands-on projects.
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=SumanthG-1312&theme=radical&no-frame=false&no-bg=true&margin-w=4)
+</td>
+<td width="45%" valign="top">
 
----
-[![](https://visitcount.itsvg.in/api?id=SumanthG-1312&icon=0&color=0)](https://visitcount.itsvg.in)
+### Currently
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+- Strengthening problem-solving with consistent DSA practice
+- Deepening my understanding of ML models and evaluation
+- Seeking internships in data science and software development
+
+</td>
+</tr>
+</table>
+
+<br>
+
+## Technical Skills
+
+<table>
+<tr>
+<td width="20%"><b>Languages</b></td>
+<td>
+<img src="https://img.shields.io/badge/C++-24292F?style=flat-square&logo=cplusplus&logoColor=white" alt="C++">
+<img src="https://img.shields.io/badge/Python-24292F?style=flat-square&logo=python&logoColor=white" alt="Python">
+<img src="https://img.shields.io/badge/JavaScript-24292F?style=flat-square&logo=javascript&logoColor=white" alt="JavaScript">
+<img src="https://img.shields.io/badge/SQL-24292F?style=flat-square&logo=mysql&logoColor=white" alt="SQL">
+</td>
+</tr>
+<tr>
+<td><b>Data & ML</b></td>
+<td>
+<img src="https://img.shields.io/badge/NumPy-24292F?style=flat-square&logo=numpy&logoColor=white" alt="NumPy">
+<img src="https://img.shields.io/badge/Pandas-24292F?style=flat-square&logo=pandas&logoColor=white" alt="Pandas">
+<img src="https://img.shields.io/badge/Scikit--learn-24292F?style=flat-square&logo=scikitlearn&logoColor=white" alt="Scikit-learn">
+<img src="https://img.shields.io/badge/Matplotlib-24292F?style=flat-square&logo=plotly&logoColor=white" alt="Matplotlib">
+</td>
+</tr>
+<tr>
+<td><b>Web</b></td>
+<td>
+<img src="https://img.shields.io/badge/HTML5-24292F?style=flat-square&logo=html5&logoColor=white" alt="HTML5">
+<img src="https://img.shields.io/badge/CSS3-24292F?style=flat-square&logo=css3&logoColor=white" alt="CSS3">
+</td>
+</tr>
+<tr>
+<td><b>Data & Cloud</b></td>
+<td>
+<img src="https://img.shields.io/badge/MySQL-24292F?style=flat-square&logo=mysql&logoColor=white" alt="MySQL">
+<img src="https://img.shields.io/badge/Google_Cloud-24292F?style=flat-square&logo=googlecloud&logoColor=white" alt="Google Cloud">
+</td>
+</tr>
+</table>
+
+<br>
+
+## Featured Projects
+
+<table>
+<tr>
+<td width="33%" valign="top">
+
+**[Project One](https://github.com/SumanthG-1312/REPO-NAME)**
+
+One line on what it does and the problem it solves.
+
+`Python` `Pandas` `Scikit-learn`
+
+</td>
+<td width="33%" valign="top">
+
+**[Project Two](https://github.com/SumanthG-1312/REPO-NAME)**
+
+One line on what it does and the problem it solves.
+
+`C++` `STL`
+
+</td>
+<td width="33%" valign="top">
+
+**[Project Three](https://github.com/SumanthG-1312/REPO-NAME)**
+
+One line on what it does and the problem it solves.
+
+`JavaScript` `HTML` `CSS`
+
+</td>
+</tr>
+</table>
+
+<br>
+
+## Contact
+
+<p align="center">
+  Open to internships, collaborations, and conversations about data and software.<br><br>
+  <a href="mailto:YOUR-EMAIL@example.com"><b>Email</b></a> &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/YOUR-LINKEDIN-ID"><b>LinkedIn</b></a>
+</p>
