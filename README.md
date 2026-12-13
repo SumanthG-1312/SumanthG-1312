@@ -14,7 +14,7 @@
   <a href="https://linkedin.com/sumanthgajjela/">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
   </a>
-  <a href="mailto:YOUR-EMAIL@example.com">
+  <a href="sumanthgajjela13@gmail.com">
     <img src="https://img.shields.io/badge/Email-24292F?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
   </a>
   <a href="https://github.com/SumanthG-1312?tab=repositories">
