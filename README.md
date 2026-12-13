@@ -1,18 +1,19 @@
-<div align="center">
-  <img src="banner.svg" alt="Sumanth Gajjela - Data Science Undergraduate" width="100%">
+ <div align="center">
+  <img src="banner.svg" alt="Sumanth Gajjela - AI Engineer | Data Science" width="100%">
 </div>
 
 <p align="center">
   <a href="#about">About</a> &nbsp;·&nbsp;
   <a href="#technical-skills">Skills</a> &nbsp;·&nbsp;
   <a href="#featured-projects">Projects</a> &nbsp;·&nbsp;
+  <a href="#current-focus">Current Focus</a> &nbsp;·&nbsp;
   <a href="#contact">Contact</a>
 </p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/YOUR-LINKEDIN-ID"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="mailto:YOUR-EMAIL@example.com"><img src="https://img.shields.io/badge/Email-24292F?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
-  <a href="https://github.com/SumanthG-1312?tab=repositories"><img src="https://img.shields.io/badge/Repositories-24292F?style=for-the-badge&logo=github&logoColor=white" alt="Repositories"></a>
+  <a href="https://github.com/SumanthG-1312?tab=repositories"><img src="https://img.shields.io/badge/Repositories-24292F?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
 </p>
 
 <br>
@@ -23,16 +24,22 @@
 
 ### About
 
-B.Tech student in Computer Science & Data Science, focused on building practical, well-structured solutions with data and code. I enjoy turning problems into clean algorithms and applying machine learning fundamentals through hands-on projects.
+B.Tech undergraduate in Computer Science & Data Science, focused on **AI Engineering and Software Development**.
+
+I work on building AI-powered applications, intelligent agents, and backend systems by combining software engineering fundamentals with modern LLM technologies.
+
+My interests include Generative AI, Agentic AI, Retrieval-Augmented Generation (RAG), Model Context Protocol (MCP), and designing reliable AI-driven systems.
 
 </td>
 <td width="45%" valign="top">
 
 ### Currently
 
-- Strengthening problem-solving with consistent DSA practice
-- Deepening my understanding of ML models and evaluation
-- Seeking internships in data science and software development
+- Building AI-powered applications and autonomous agents.
+- Implementing local and remote MCP servers.
+- Exploring advanced RAG architectures and LLM evaluations.
+- Strengthening software engineering and backend development.
+- Exploring LLM fine-tuning and model optimization.
 
 </td>
 </tr>
@@ -44,81 +51,100 @@ B.Tech student in Computer Science & Data Science, focused on building practical
 
 <table>
 <tr>
-<td width="20%"><b>Languages</b></td>
+<td width="22%"><b>Programming Languages</b></td>
 <td>
-<img src="https://img.shields.io/badge/C++-24292F?style=flat-square&logo=cplusplus&logoColor=white" alt="C++">
-<img src="https://img.shields.io/badge/Python-24292F?style=flat-square&logo=python&logoColor=white" alt="Python">
-<img src="https://img.shields.io/badge/JavaScript-24292F?style=flat-square&logo=javascript&logoColor=white" alt="JavaScript">
-<img src="https://img.shields.io/badge/SQL-24292F?style=flat-square&logo=mysql&logoColor=white" alt="SQL">
+<img src="https://img.shields.io/badge/Python-24292F?style=flat-square&logo=python&logoColor=white">
+<img src="https://img.shields.io/badge/C++-24292F?style=flat-square&logo=cplusplus&logoColor=white">
+<img src="https://img.shields.io/badge/JavaScript-24292F?style=flat-square&logo=javascript&logoColor=white">
+<img src="https://img.shields.io/badge/SQL-24292F?style=flat-square&logo=mysql&logoColor=white">
 </td>
 </tr>
+
 <tr>
-<td><b>Data & ML</b></td>
+<td><b>Python & Backend</b></td>
 <td>
-<img src="https://img.shields.io/badge/NumPy-24292F?style=flat-square&logo=numpy&logoColor=white" alt="NumPy">
-<img src="https://img.shields.io/badge/Pandas-24292F?style=flat-square&logo=pandas&logoColor=white" alt="Pandas">
-<img src="https://img.shields.io/badge/Scikit--learn-24292F?style=flat-square&logo=scikitlearn&logoColor=white" alt="Scikit-learn">
-<img src="https://img.shields.io/badge/Matplotlib-24292F?style=flat-square&logo=plotly&logoColor=white" alt="Matplotlib">
+<img src="https://img.shields.io/badge/FastAPI-24292F?style=flat-square&logo=fastapi&logoColor=white">
+<img src="https://img.shields.io/badge/Pydantic-24292F?style=flat-square&logo=pydantic&logoColor=white">
+<img src="https://img.shields.io/badge/OOP-24292F?style=flat-square">
+<img src="https://img.shields.io/badge/REST_APIs-24292F?style=flat-square">
+<img src="https://img.shields.io/badge/Iterators_&_Generators-24292F?style=flat-square">
+<img src="https://img.shields.io/badge/Decorators-24292F?style=flat-square">
 </td>
 </tr>
+
 <tr>
-<td><b>Web</b></td>
+<td><b>Generative AI & LLMs</b></td>
 <td>
-<img src="https://img.shields.io/badge/HTML5-24292F?style=flat-square&logo=html5&logoColor=white" alt="HTML5">
-<img src="https://img.shields.io/badge/CSS3-24292F?style=flat-square&logo=css3&logoColor=white" alt="CSS3">
+<img src="https://img.shields.io/badge/LangChain-24292F?style=flat-square&logo=langchain&logoColor=white">
+<img src="https://img.shields.io/badge/LangGraph-24292F?style=flat-square">
+<img src="https://img.shields.io/badge/RAG-24292F?style=flat-square">
+<img src="https://img.shields.io/badge/LLM_Applications-24292F?style=flat-square">
+<img src="https://img.shields.io/badge/Prompt_Engineering-24292F?style=flat-square">
+<img src="https://img.shields.io/badge/Embeddings-24292F?style=flat-square">
+<img src="https://img.shields.io/badge/Vector_Search-24292F?style=flat-square">
+<img src="https://img.shields.io/badge/AI_Agents-24292F?style=flat-square">
 </td>
 </tr>
+
 <tr>
-<td><b>Data & Cloud</b></td>
+<td><b>Agentic AI & Protocols</b></td>
 <td>
-<img src="https://img.shields.io/badge/MySQL-24292F?style=flat-square&logo=mysql&logoColor=white" alt="MySQL">
-<img src="https://img.shields.io/badge/Google_Cloud-24292F?style=flat-square&logo=googlecloud&logoColor=white" alt="Google Cloud">
+<img src="https://img.shields.io/badge/Model_Context_Protocol-24292F?style=flat-square">
+<img src="https://img.shields.io/badge/MCP_Servers-24292F?style=flat-square">
+<img src="https://img.shields.io/badge/MCP_Clients-24292F?style=flat-square">
+<img src="https://img.shields.io/badge/STDIO-24292F?style=flat-square">
+<img src="https://img.shields.io/badge/Streamable_HTTP-24292F?style=flat-square">
+<img src="https://img.shields.io/badge/Tool_Calling-24292F?style=flat-square">
+<img src="https://img.shields.io/badge/Agent_Workflows-24292F?style=flat-square">
 </td>
 </tr>
-</table>
 
-<br>
-
-## Featured Projects
-
-<table>
 <tr>
-<td width="33%" valign="top">
-
-**[Project One](https://github.com/SumanthG-1312/REPO-NAME)**
-
-One line on what it does and the problem it solves.
-
-`Python` `Pandas` `Scikit-learn`
-
-</td>
-<td width="33%" valign="top">
-
-**[Project Two](https://github.com/SumanthG-1312/REPO-NAME)**
-
-One line on what it does and the problem it solves.
-
-`C++` `STL`
-
-</td>
-<td width="33%" valign="top">
-
-**[Project Three](https://github.com/SumanthG-1312/REPO-NAME)**
-
-One line on what it does and the problem it solves.
-
-`JavaScript` `HTML` `CSS`
-
+<td><b>Data Science & Analytics</b></td>
+<td>
+<img src="https://img.shields.io/badge/NumPy-24292F?style=flat-square&logo=numpy&logoColor=white">
+<img src="https://img.shields.io/badge/Pandas-24292F?style=flat-square&logo=pandas&logoColor=white">
+<img src="https://img.shields.io/badge/Matplotlib-24292F?style=flat-square&logo=plotly&logoColor=white">
+<img src="https://img.shields.io/badge/Data_Analysis-24292F?style=flat-square">
+<img src="https://img.shields.io/badge/EDA-24292F?style=flat-square">
+<img src="https://img.shields.io/badge/Statistical_Fundamentals-24292F?style=flat-square">
 </td>
 </tr>
-</table>
 
-<br>
+<tr>
+<td><b>Databases & Storage</b></td>
+<td>
+<img src="https://img.shields.io/badge/MySQL-24292F?style=flat-square&logo=mysql&logoColor=white">
+<img src="https://img.shields.io/badge/SQLite-24292F?style=flat-square&logo=sqlite&logoColor=white">
+<img src="https://img.shields.io/badge/DuckDB-24292F?style=flat-square">
+<img src="https://img.shields.io/badge/ChromaDB-24292F?style=flat-square">
+<img src="https://img.shields.io/badge/FAISS-24292F?style=flat-square">
+<img src="https://img.shields.io/badge/Vector_Databases-24292F?style=flat-square">
+</td>
+</tr>
 
-## Contact
+<tr>
+<td><b>LLM Providers & Tools</b></td>
+<td>
+<img src="https://img.shields.io/badge/Ollama-24292F?style=flat-square">
+<img src="https://img.shields.io/badge/Groq-24292F?style=flat-square">
+<img src="https://img.shields.io/badge/Gemini-24292F?style=flat-square&logo=googlegemini&logoColor=white">
+<img src="https://img.shields.io/badge/Claude_Desktop-24292F?style=flat-square">
+<img src="https://img.shields.io/badge/LangSmith-24292F?style=flat-square">
+</td>
+</tr>
 
-<p align="center">
-  Open to internships, collaborations, and conversations about data and software.<br><br>
-  <a href="mailto:YOUR-EMAIL@example.com"><b>Email</b></a> &nbsp;·&nbsp;
-  <a href="https://www.linkedin.com/in/YOUR-LINKEDIN-ID"><b>LinkedIn</b></a>
-</p>
+<tr>
+<td><b>Web Technologies</b></td>
+<td>
+<img src="https://img.shields.io/badge/HTML5-24292F?style=flat-square&logo=html5&logoColor=white">
+<img src="https://img.shields.io/badge/CSS3-24292F?style=flat-square&logo=css3&logoColor=white">
+<img src="https://img.shields.io/badge/React-24292F?style=flat-square&logo=react&logoColor=white">
+</td>
+</tr>
+
+<tr>
+<td><b>Developer Tools</b></td>
+<td>
+<img src="https://img.shields.io/badge/Git-24292F?style=flat-square&logo=git&logoColor=white">
+<img src="https://img.shields.io/badge/GitHub-24292F?style=flat-square&logo=github&
